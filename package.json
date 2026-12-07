@@ -1,0 +1,23 @@
+{
+  "name": "ghl-conversation-summarizer",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "GoHighLevel conversation summarization and structured CRM note updater using Gemini",
+  "dependencies": {
+    "axios": "^1.22.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongodb": "^7.10.0",
+    "mongoose": "^9.13.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
